@@ -5,6 +5,7 @@ import Register from "./page/Register";
 import UploadImage from "./page/UploadImage";
 
 function App() {
+  console.log("bottle");
   return (
     <AuthProvider>
       <BrowserRouter>
